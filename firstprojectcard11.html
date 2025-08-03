@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box</title>
+    <link href="https://fonts.cdnfonts.com/css/samsung-sharp-sans" rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Samsung Sharp Sans', sans-serif;
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .btn {
+            cursor: pointer;
+            background-color: aqua;
+            color: black;
+            padding: 10px;
+            border-radius: 7px;
+            border: none;
+        }
+
+        .one {
+            background: #22C1C3;
+            background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(181, 159, 85, 1) 93%, rgba(253, 187, 45, 1) 100%);
+            color: black;
+            width: 600px;
+            margin: 200px auto;
+            padding: 60px;
+            line-height: 1.2;
+            border-radius: 15px;       
+        } 
+        .name{
+            font-size: 12px;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 3px;
+            color: navy;
+        } 
+        .title{
+            margin: 15px 0px;
+            
+        } 
+
+        .two{
+            line-height: 1.2;
+            max-width: 50ch;
+            text-align: justify;
+        }
+
+        .btn{
+            margin-top: 20px;
+            word-spacing: 2px;
+            line-height: 1.2;
+            font-size: 12px;
+            border-radius: 10px;
+            text-decoration-line: underline;
+            font-family: 'Samsung Sharp Sans', sans-serif;
+        }
+        .one:hover{
+            box-shadow: 30px 30px 30px rgb(78, 177, 216);
+        }
+ 
+    </style>
+</head>
+<body>
+    <div class="one">
+        <p class="name">ScholarLogic</p>
+
+        <h1 class="title">Learning simplify Employment</h1>
+        <p class="two">Scholar logic institue teach in full stack web development and also telling about extra courses.this institue
+            established in 2002.</p>
+        <button class="btn">Learn more</button>
+    </div>
+    
+</body>
+
+</html>
